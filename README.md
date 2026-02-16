@@ -25,13 +25,13 @@ The mashup pipeline follows a **4-stage audio processing workflow**:
 ┌─────────────────────────────────────────────────────────────────┐
 │                    MASHUP PIPELINE                              │
 │                                                                 │
-│  ┌──────────┐    ┌──────────┐    ┌──────────┐    ┌──────────┐  │
-│  │  SEARCH  │───▶│ DOWNLOAD │───▶│   TRIM   │───▶│  MERGE   │  │
-│  │ YouTube  │    │  Audio   │    │ First Ys │    │ All Clips│  │
-│  └──────────┘    └──────────┘    └──────────┘    └──────────┘  │
+│  ┌──────────┐    ┌──────────┐    ┌──────────┐    ┌──────────┐   │
+│  │  SEARCH  │───▶│ DOWNLOAD │───▶│   TRIM   │───▶│  MERGE   │   │
+│  │ YouTube  │    │  Audio   │    │ First Ys │    │ All Clips│   │
+│  └──────────┘    └──────────┘    └──────────┘    └──────────┘   │
 │                                                                 │
-│  Input: Singer   N audio files   N trimmed       1 output MP3  │
-│         Name     (.mp3)          segments                      │
+│  Input: Singer   N audio files   N trimmed       1 output MP3   │
+│         Name     (.mp3)          segments                       │
 └─────────────────────────────────────────────────────────────────┘
 ```
 
